@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  font-family: "Zalando Sans", sans-serif;
+  background-image: url("images/drive-download-20250929T165605Z-1-001/mainBackground.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+}
+
+nav {
+    background-color: rgba(14, 1, 1, 0.457);
+    color: rgb(225, 0, 0);
+    backdrop-filter: blur(10px);
+    font-style: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4rem;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+
+
+}
+
+.nav-links {
+    display: flex;
+}
+
+ul li{
+    list-style: none;
+    padding: 0 20px;
+    font-size: 20px;
+    line-height: 100px;
+    
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+ul li a:hover {
+    color: rgb(192, 229, 7);
+}
+
+.container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("images/drive-download-20250929T165605Z-1-001/mainBackground.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;
+    
+    
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.032);
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+
+
+
+.card {
+    color: white;
+    text-align: center;
+    
+    background-color: rgba(41, 47, 75, 0.123);
+    width: 700px;
+    border: 1px solid rgba(255, 255, 255, 0.185);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 1.5rem;
+
+}
+
+.card h1 {
+    font-size: 40px;
+    padding: 20px;
+    
+}
+
+.card p {
+    font-size: 18px;
+    line-height: 1.8rem;
+}
+
+@media (max-width: 800px) {
+    .card {
+        width: 300px;
+    }
+}
+
+@media (max-width: 500px) {
+    .card {
+        width: 200px;
+        padding: 45px;
+    }
+}
+
+@media (max-width: 636px) {
+    nav ul {
+        display: none;
+    }
+
+    .icons {
+        display: flex;
+    }
+}
+.icons {
+    display: none;
+    color: white;
+    padding: 35px;
+    font-size: 30px;
+    justify-content: space-evenly;
+    
+}
+
+footer {
+    background-color: #0d0d0d21;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 10px;
+    backdrop-filter: blur(10px);
+}
+
+.offers-card {
+    
+}
